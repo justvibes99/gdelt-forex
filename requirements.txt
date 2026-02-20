@@ -1,0 +1,9 @@
+pandas
+numpy
+fredapi
+statsmodels
+plotly
+streamlit
+python-dotenv
+scipy
+yfinance
